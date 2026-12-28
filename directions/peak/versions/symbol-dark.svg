@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <title>AcoustiCurve</title>
+  <!-- The narrow peak that a hum makes in a picture of the sound, and the line that cuts it.
+       Together: the letter A. -->
+  <path fill="none" stroke="#2FA3B5" stroke-width="36"
+    d="M16 222h22C92 222 92 34 128 34s36 188 90 188h22"/>
+  <rect fill="#D08614" x="44" y="136" width="168" height="32" rx="6"/>
+</svg>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+  <title>AcoustiCurve</title>
+  <path fill="none" stroke="#008A9E" stroke-width="3"
+    d="M1 20.500h2.500C8.5 20.5 8.5 3.5 12 3.500s3.5 17 8.5 17H23"/>
+  <path fill="#C47A00" d="M4 13h16v3H4z"/>
+</svg>

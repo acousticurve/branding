@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16">
+  <title>AcoustiCurve</title>
+  <!-- Straight parts on whole pixels. -->
+  <path fill="none" stroke="#008A9E" stroke-width="2" stroke-linecap="square"
+    d="M2 13h2a2 2 0 0 0 2-2V6a3 3 0 0 1 3-3h5"/>
+  <rect fill="#C47A00" x="9" y="8" width="5" height="5" rx="2.3"/>
+</svg>

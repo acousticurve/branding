@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <title>AcoustiCurve</title>
+  <!-- A fan curve that steps up, past the hum. -->
+  <path fill="none" stroke="#2FA3B5" stroke-width="40" stroke-linecap="round"
+    d="M32 212h26a38 38 0 0 0 38-38v-66a60 60 0 0 1 60-60h68"/>
+  <circle fill="#D08614" cx="188" cy="168" r="44"/>
+</svg>
