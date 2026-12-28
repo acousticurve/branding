@@ -2,7 +2,7 @@
 
 The logo, colours and type of AcoustiCurve, an app that finds the speeds at which PC fans hum.
 
-**The logo is not chosen yet.** There are three directions, side by side in
+**The logo is C, Peak.** It was chosen from three directions, side by side in
 [directions/overview.png](directions/overview.png):
 
 | | Idea | Sheet |
@@ -11,8 +11,8 @@ The logo, colours and type of AcoustiCurve, an app that finds the speeds at whic
 | B Step | A fan curve that steps up, past the hum. | [step](directions/step/sheet.png) |
 | C Peak | The narrow peak that a hum makes in a picture of the sound, with a line that cuts it. It is also an A. | [peak](directions/peak/sheet.png) |
 
-C is the recommendation. The app shows real results as strips, so a strip as the logo could be taken for one, while C is
-the first letter of the name and can still be read in one colour and at 16 pixels. The finished set in [final/](final/) is made from C.
+The app shows real results as strips, so a strip as the logo could be taken for one, while C is the first letter of the
+name and can still be read in one colour and at 16 pixels. The finished set in [final/](final/) is made from C.
 
 ## Files
 
