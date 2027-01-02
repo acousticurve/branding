@@ -76,7 +76,17 @@ Write the name as AcoustiCurve: one word, with a capital A and a capital C.
 - Do not put the coloured logo on a photo or on a strong colour. Use the black or white one there.
 - Do not add a fan or sound waves.
 
+## Licence
+
+The logo, which is everything in `final/` and `directions/`, is licensed under
+[CC BY-ND 4.0](https://creativecommons.org/licenses/by-nd/4.0/). The full text is in [LICENSE](LICENSE).
+
+- You may use and share it, also commercially, if you give credit: "AcoustiCurve logo, AcoustiCurve contributors,
+  CC BY-ND 4.0", with links to this repository and the licence.
+- You may change its size or file format, but not share a changed version.
+
+The fonts in `fonts/` have [their own licence](fonts/LICENSE.txt).
+
 ## Open questions
 
 - Nobody has checked whether the name or a similar logo is in use elsewhere, or is a trademark.
-- There is no licence for the logo yet. Until there is, it may not be reused.
