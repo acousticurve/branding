@@ -231,7 +231,7 @@ def social(direction: str) -> Image.Image:
     card = Image.new("RGBA", (1280, 640), DARK["page"])
     pen = ImageDraw.Draw(card)
     put(card, logo(direction, DARK, 800), 96, 176)
-    pen.text((96, 416), "Find the speeds at which your fans hum.", DARK["ink"], words(44))
+    pen.text((96, 416), "Find the speeds that hum. Get quieter curves.", DARK["ink"], words(44))
     pen.text((96, 480), "For Windows, with FanControl and a microphone", "#A8B6BB", words(30))
     return card
 
